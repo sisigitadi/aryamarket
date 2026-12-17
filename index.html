@@ -3,6 +3,21 @@
 
 <head>
   <meta charset="UTF-8">
+  <script>
+    // Basis aset lokal: jalan di domain sendiri (/) maupun salinan demo
+    // /demo/aryamarket tanpa slash akhir (href relatif "app.css" akan
+    // ter-resolve ke /demo/app.css yang 404 tanpa basis ini).
+    (function () {
+      var p = window.location.pathname;
+      var base = './';
+      var m = p.match(/^(.*\/demo\/aryamarket)(?:\/|$)/);
+      if (m) base = m[1] + '/';
+      else if (!p.endsWith('/')) base = p.slice(0, p.lastIndexOf('/') + 1) || './';
+      var b = document.createElement('base');
+      b.href = base;
+      document.head.appendChild(b);
+    })();
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>AryaMarket : Modern Minimalist Fashion &amp; Curated Apparel</title>
 
@@ -9060,6 +9075,7 @@
 
     // Persistensi demo: perubahan admin & pesanan contoh bertahan di browser pengunjung.
     const MOCKDB_STORAGE_KEY = 'aryamarket_mockdb_v2';
+    const MOCKDB_DEFAULTS = JSON.parse(JSON.stringify(MockDB));
     function persistMockDb() {
       try { localStorage.setItem(MOCKDB_STORAGE_KEY, JSON.stringify(MockDB)); } catch (e) { console.warn('MockDB persist gagal:', e); }
     }
@@ -9069,6 +9085,28 @@
         if (saved && typeof saved === 'object') {
           if (saved.settings) Object.assign(MockDB.settings, saved.settings);
           ['products','orders','coupons','campaigns'].forEach(k => { if (saved[k]) MockDB[k] = saved[k]; });
+          // Sembuhkan state lama yang rusak (tersimpan saat build demo
+          // sebelumnya error) tanpa menghapus edit admin/pesanan yang sah:
+          Object.keys(MockDB.settings).forEach(k => {
+            const v = MockDB.settings[k];
+            if (typeof v === 'string' && v.includes('demo1234') && MOCKDB_DEFAULTS.settings[k] !== undefined) {
+              MockDB.settings[k] = MOCKDB_DEFAULTS.settings[k];
+            }
+          });
+          try {
+            const hs = JSON.parse(MockDB.settings.HERO_SLIDES_JSON || '[]');
+            if (!Array.isArray(hs) || hs.filter(x => x && x.image_url).length === 0) {
+              MockDB.settings.HERO_SLIDES_JSON = MOCKDB_DEFAULTS.settings.HERO_SLIDES_JSON;
+            }
+          } catch (e) { MockDB.settings.HERO_SLIDES_JSON = MOCKDB_DEFAULTS.settings.HERO_SLIDES_JSON; }
+          if (!Array.isArray(MockDB.products) || MockDB.products.length === 0) {
+            MockDB.products = JSON.parse(JSON.stringify(MOCKDB_DEFAULTS.products));
+          }
+          const camp = MockDB.campaigns || {};
+          const endOk = v => { const d = new Date(String(v || '').replace(' ', 'T')); return !isNaN(d) && d.getTime() > Date.now(); };
+          if (!camp.flashSale || !endOk(camp.flashSale.ends_at)) camp.flashSale = JSON.parse(JSON.stringify(MOCKDB_DEFAULTS.campaigns.flashSale));
+          if (!Array.isArray(camp.bundles) || camp.bundles.length === 0) camp.bundles = JSON.parse(JSON.stringify(MOCKDB_DEFAULTS.campaigns.bundles));
+          MockDB.campaigns = camp;
         }
       } catch (e) { console.warn('MockDB restore gagal:', e); }
     })();
@@ -9109,7 +9147,7 @@
         category: '',
         search: '',
         minPrice: 0,
-        maxPrice: 2500000,
+        maxPrice: 10000000,
         size: '',
         badge: '',
         onlyDiscount: false,
@@ -11105,7 +11143,9 @@
       window.history.replaceState({}, '', url);
       renderLinktreeView();
       updateDynamicOgAndSeoTags();
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+      window.scrollTo({ top: 0, behavior: 'auto' });
+      const ltTitle = document.getElementById('linktree-title');
+      if (ltTitle) { ltTitle.setAttribute('tabindex', '-1'); ltTitle.focus({ preventScroll: true }); }
     }
 
     function syncFloatingButtonsOffset() {
@@ -11118,8 +11158,9 @@
       );
       const waWrapper = document.getElementById('floating-wa-cs-wrapper');
       const accFab = document.getElementById('quick-account-fab');
+      const demoPill = document.getElementById('demo-portfolio-pill');
       const offsetPx = isBannerVisible ? (banner.offsetHeight + 16) + 'px' : '';
-      [waWrapper, accFab].forEach(el => {
+      [waWrapper, accFab, demoPill].forEach(el => {
         if (!el) return;
         el.classList.remove('bottom-36', 'sm:bottom-24');
         el.classList.add('bottom-4');
@@ -11727,6 +11768,12 @@
           if (Array.isArray(parsed)) {
             slides = parsed.filter(s => s && (s.is_active === undefined || s.is_active === true || String(s.is_active).toUpperCase() === 'TRUE'));
           }
+        } catch (e) { }
+      }
+      if (slides.length === 0 && typeof MOCKDB_DEFAULTS !== 'undefined') {
+        try {
+          const def = JSON.parse(MOCKDB_DEFAULTS.settings.HERO_SLIDES_JSON || '[]');
+          if (Array.isArray(def)) slides = def.filter(x => x && x.image_url);
         } catch (e) { }
       }
       if (slides.length === 0) {
@@ -12718,6 +12765,11 @@
       }, { threshold: 0.01, rootMargin: '0px 0px 80px 0px' });
 
       document.querySelectorAll('.reveal-on-scroll:not(.revealed)').forEach(el => observer.observe(el));
+      // Pengaman: kartu tidak boleh nyangkut opacity 0 bila observer
+      // tidak pernah memicu (mis. render saat view masih tersembunyi).
+      setTimeout(() => {
+        document.querySelectorAll('.reveal-on-scroll:not(.revealed)').forEach(el => el.classList.add('revealed'));
+      }, 1200);
     }
 
     // 15. Storefront Initialization & Data Fetching
@@ -12772,7 +12824,8 @@
       initCookieConsentBanner();
       syncFloatingButtonsOffset();
       window.addEventListener('resize', syncFloatingButtonsOffset, { passive: true });
-      setTimeout(syncFloatingButtonsOffset, 80);
+      window.addEventListener('load', syncFloatingButtonsOffset);
+      [80, 400, 1200].forEach(ms => setTimeout(syncFloatingButtonsOffset, ms));
 
       // 5. Render Footer Dynamic Channels & Website QR
       renderFooterChannels();
@@ -16132,13 +16185,17 @@
     function startCountdownTimer() {
       function updateTimer() {
         const now = new Date();
-        let targetDate = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1);
+        let targetDate = null;
+        const fsEnd = AppState.campaigns && AppState.campaigns.flashSale && AppState.campaigns.flashSale.ends_at;
         const activeBundles = (AppState.campaigns && AppState.campaigns.bundles ? AppState.campaigns.bundles : []).filter(b => b.is_active === true || String(b.is_active).toUpperCase() === 'TRUE');
-        if (activeBundles.length > 0 && activeBundles[0].ends_at) {
-          const parsedEnd = parseFlexibleDate(activeBundles[0].ends_at);
-          if (parsedEnd && parsedEnd.getTime() > now.getTime()) {
-            targetDate = parsedEnd;
-          }
+        [fsEnd, activeBundles.length > 0 ? activeBundles[0].ends_at : null].forEach(v => {
+          if (targetDate || !v) return;
+          const parsedEnd = parseFlexibleDate(v);
+          if (parsedEnd && parsedEnd.getTime() > now.getTime()) targetDate = parsedEnd;
+        });
+        if (!targetDate) {
+          // Demo: target bergulir 3 hari ke depan supaya tidak 00:00:00.
+          targetDate = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 3, 23, 59, 59);
         }
         const diff = Math.max(0, targetDate - now);
 
@@ -16150,7 +16207,7 @@
         const mEl = document.getElementById('countdown-minutes');
         const sEl = document.getElementById('countdown-seconds');
         if (hEl && mEl && sEl) {
-          hEl.textContent = ('0' + hours).slice(-2);
+          hEl.textContent = String(hours).padStart(2, '0');
           mEl.textContent = ('0' + minutes).slice(-2);
           sEl.textContent = ('0' + seconds).slice(-2);
         }
