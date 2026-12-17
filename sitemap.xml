@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <!-- AryaMarket Root (Linktree Hub) -->
+  <url>
+    <loc>https://aryamarket.sigitadi.id/</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://aryamarket.sigitadi.id/?lang=id"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aryamarket.sigitadi.id/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aryamarket.sigitadi.id/"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- AryaMarket Full Storefront Home -->
+  <url>
+    <loc>https://aryamarket.sigitadi.id/?view=home</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://aryamarket.sigitadi.id/?view=home&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aryamarket.sigitadi.id/?view=home&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aryamarket.sigitadi.id/?view=home"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.95</priority>
+  </url>
+
+  <!-- AI & LLM Index -->
+  <url>
+    <loc>https://aryamarket.sigitadi.id/llms.txt</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.70</priority>
+  </url>
+
+  <!-- Curated Outfit Bundles (BND-001 .. BND-003) -->
+  <url>
+    <loc>https://aryamarket.sigitadi.id/?bundle=BND-001</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://aryamarket.sigitadi.id/?bundle=BND-001&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aryamarket.sigitadi.id/?bundle=BND-001&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aryamarket.sigitadi.id/?bundle=BND-001"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://aryamarket.sigitadi.id/?bundle=BND-002</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://aryamarket.sigitadi.id/?bundle=BND-002&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aryamarket.sigitadi.id/?bundle=BND-002&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aryamarket.sigitadi.id/?bundle=BND-002"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://aryamarket.sigitadi.id/?bundle=BND-003</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://aryamarket.sigitadi.id/?bundle=BND-003&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aryamarket.sigitadi.id/?bundle=BND-003&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aryamarket.sigitadi.id/?bundle=BND-003"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <!-- 19 Curated Apparel Articles (PRD-001 .. PRD-019) -->
+  <url>
+    <loc>https://aryamarket.sigitadi.id/?product=PRD-001</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://aryamarket.sigitadi.id/?product=PRD-001&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aryamarket.sigitadi.id/?product=PRD-001&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aryamarket.sigitadi.id/?product=PRD-001"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://aryamarket.sigitadi.id/?product=PRD-002</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://aryamarket.sigitadi.id/?product=PRD-002&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aryamarket.sigitadi.id/?product=PRD-002&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aryamarket.sigitadi.id/?product=PRD-002"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://aryamarket.sigitadi.id/?product=PRD-003</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://aryamarket.sigitadi.id/?product=PRD-003&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aryamarket.sigitadi.id/?product=PRD-003&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aryamarket.sigitadi.id/?product=PRD-003"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://aryamarket.sigitadi.id/?product=PRD-004</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://aryamarket.sigitadi.id/?product=PRD-004&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aryamarket.sigitadi.id/?product=PRD-004&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aryamarket.sigitadi.id/?product=PRD-004"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://aryamarket.sigitadi.id/?product=PRD-005</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://aryamarket.sigitadi.id/?product=PRD-005&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aryamarket.sigitadi.id/?product=PRD-005&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aryamarket.sigitadi.id/?product=PRD-005"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://aryamarket.sigitadi.id/?product=PRD-006</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://aryamarket.sigitadi.id/?product=PRD-006&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aryamarket.sigitadi.id/?product=PRD-006&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aryamarket.sigitadi.id/?product=PRD-006"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://aryamarket.sigitadi.id/?product=PRD-007</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://aryamarket.sigitadi.id/?product=PRD-007&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aryamarket.sigitadi.id/?product=PRD-007&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aryamarket.sigitadi.id/?product=PRD-007"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://aryamarket.sigitadi.id/?product=PRD-008</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://aryamarket.sigitadi.id/?product=PRD-008&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aryamarket.sigitadi.id/?product=PRD-008&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aryamarket.sigitadi.id/?product=PRD-008"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://aryamarket.sigitadi.id/?product=PRD-009</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://aryamarket.sigitadi.id/?product=PRD-009&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aryamarket.sigitadi.id/?product=PRD-009&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aryamarket.sigitadi.id/?product=PRD-009"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://aryamarket.sigitadi.id/?product=PRD-010</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://aryamarket.sigitadi.id/?product=PRD-010&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aryamarket.sigitadi.id/?product=PRD-010&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aryamarket.sigitadi.id/?product=PRD-010"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://aryamarket.sigitadi.id/?product=PRD-011</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://aryamarket.sigitadi.id/?product=PRD-011&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aryamarket.sigitadi.id/?product=PRD-011&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aryamarket.sigitadi.id/?product=PRD-011"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://aryamarket.sigitadi.id/?product=PRD-012</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://aryamarket.sigitadi.id/?product=PRD-012&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aryamarket.sigitadi.id/?product=PRD-012&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aryamarket.sigitadi.id/?product=PRD-012"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://aryamarket.sigitadi.id/?product=PRD-013</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://aryamarket.sigitadi.id/?product=PRD-013&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aryamarket.sigitadi.id/?product=PRD-013&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aryamarket.sigitadi.id/?product=PRD-013"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://aryamarket.sigitadi.id/?product=PRD-014</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://aryamarket.sigitadi.id/?product=PRD-014&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aryamarket.sigitadi.id/?product=PRD-014&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aryamarket.sigitadi.id/?product=PRD-014"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://aryamarket.sigitadi.id/?product=PRD-015</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://aryamarket.sigitadi.id/?product=PRD-015&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aryamarket.sigitadi.id/?product=PRD-015&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aryamarket.sigitadi.id/?product=PRD-015"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://aryamarket.sigitadi.id/?product=PRD-016</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://aryamarket.sigitadi.id/?product=PRD-016&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aryamarket.sigitadi.id/?product=PRD-016&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aryamarket.sigitadi.id/?product=PRD-016"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://aryamarket.sigitadi.id/?product=PRD-017</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://aryamarket.sigitadi.id/?product=PRD-017&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aryamarket.sigitadi.id/?product=PRD-017&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aryamarket.sigitadi.id/?product=PRD-017"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://aryamarket.sigitadi.id/?product=PRD-018</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://aryamarket.sigitadi.id/?product=PRD-018&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aryamarket.sigitadi.id/?product=PRD-018&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aryamarket.sigitadi.id/?product=PRD-018"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://aryamarket.sigitadi.id/?product=PRD-019</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://aryamarket.sigitadi.id/?product=PRD-019&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aryamarket.sigitadi.id/?product=PRD-019&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aryamarket.sigitadi.id/?product=PRD-019"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
+</urlset>
